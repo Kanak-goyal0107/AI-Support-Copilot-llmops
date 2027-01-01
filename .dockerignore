@@ -1,0 +1,7 @@
+__pycache__/
+.github
+llmops-env
+*.pyc
+.pytest_cache/
+.env
+.DS_Store

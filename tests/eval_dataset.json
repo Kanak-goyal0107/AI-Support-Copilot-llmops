@@ -1,0 +1,14 @@
+[
+  {
+    "user_input": "What is the refund policy for online purchases?",
+    "reference": "Replace with exact refund rules from your policy files."
+  },
+  {
+    "user_input": "What are the return or exchange eligibility rules?",
+    "reference": "Replace with exact return/exchange eligibility rules from your policy files."
+  },
+  {
+    "user_input": "What is the policy on employee gym memberships?",
+    "reference": "The provided policy documents do not contain information about employee gym memberships."
+  }
+]

@@ -1,0 +1,25 @@
+# Environment variables & API keys (DO NOT push these)
+.env
+.env.*
+
+# Virtual environment
+llmops-env/
+venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing & caches
+.pytest_cache/
+.cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+.venv/
+.venv.venv/
